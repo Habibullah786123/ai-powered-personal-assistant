@@ -1,0 +1,27 @@
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.iml
+
+# Flutter build and tooling files
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/*.keystore
+**/*.jks
+
+# Node build/dependency files
+**/node_modules/
+**/.vercel/
+.env
+.env.local
+.env.production
+.env.development
+.env.staging
+
+# Secrets and Firebase runtime configs
+**/.runtimeconfig.json
+**/serviceAccountKey.json

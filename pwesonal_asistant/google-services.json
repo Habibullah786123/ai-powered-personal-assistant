@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "541609396136",
+    "project_id": "personal-asistant-33a69",
+    "storage_bucket": "personal-asistant-33a69.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:541609396136:android:137b10a23e9406ad453f9d",
+        "android_client_info": {
+          "package_name": "com.example.pwesonal_asistant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA168BfRfn5xMNUYRl03c_xlxP72rWrfV8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
